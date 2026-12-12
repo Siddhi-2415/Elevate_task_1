@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaFlow — Modern Web Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="NovaFlow Home">
+        <span class="logo-mark" aria-hidden="true">NF</span>
+        <span class="logo-text">NovaFlow</span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#contact" class="nav-cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Task 1 • Responsive Web Design</span>
+          <h1>Build Fast, Clean &amp; Responsive Websites With Confidence</h1>
+          <p>
+            Launch modern web interfaces crafted with semantic HTML5, flexible CSS Grid,
+            and adaptive Flexbox layouts that look sharp on desktops, tablets, and phones.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-primary">Explore Features</a>
+            <a href="#workflow" class="btn btn-secondary">See How It Works</a>
+          </div>
+          <div class="hero-stats" aria-label="Highlights">
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Pure HTML &amp; CSS</span>
+            </div>
+            <div class="stat-item">
+              <strong>Mobile-Ready</strong>
+              <span>Adaptive Breakpoints</span>
+            </div>
+            <div class="stat-item">
+              <strong>Semantic</strong>
+              <span>Accessible Markup</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="preview-card">
+            <div class="preview-topbar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="preview-url">novaflow.local</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-pill">Responsive Layout Engine</div>
+              <div class="preview-bars">
+                <div class="bar wide"></div>
+                <div class="bar medium"></div>
+              </div>
+              <div class="preview-cards-row">
+                <div class="mini-box">
+                  <span class="mini-title">Flexbox</span>
+                  <span class="mini-sub">1D Alignment</span>
+                </div>
+                <div class="mini-box">
+                  <span class="mini-title">CSS Grid</span>
+                  <span class="mini-sub">2D Structure</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (CSS Grid) -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Core Layout Features</h2>
+          <p>Built around foundational front-end principles for speed, clarity, and maintainability.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">01</div>
+            <h3>Semantic HTML5</h3>
+            <p>
+              Uses meaningful tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+              <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code>
+              for better SEO and screen-reader accessibility.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">02</div>
+            <h3>Flexbox &amp; CSS Grid</h3>
+            <p>
+              Combines Flexbox for crisp navigation and button alignment with CSS Grid for
+              balanced multi-column content sections.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">03</div>
+            <h3>Responsive Media Queries</h3>
+            <p>
+              Smoothly adapts typography, column counts, and collapsible navigation across
+              laptop, tablet, and mobile viewports.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-to-Action Banner (Flexbox) -->
+    <section id="workflow" class="cta-section">
+      <div class="container cta-box">
+        <div class="cta-text">
+          <h2>Ready to Ship Your Landing Page?</h2>
+          <p>
+            Open this project in VS Code with Live Server, resize your browser window,
+            and inspect every responsive breakpoint in real time.
+          </p>
+        </div>
+        <a href="#contact" class="btn btn-primary">Connect With Us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Social Links -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">NF</span>
+          <span class="logo-text">NovaFlow</span>
+        </a>
+        <p>Web Development Internship • Task 1 Responsive Landing Page.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social-group">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 0.5C5.37 0.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63 0.5 12 0.5z"/>
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 NovaFlow. Built with HTML5 &amp; CSS3.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
